@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>우체국 주요 업무 안내 포털 | 국민과 함께하는 우정사업본부</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Top Utility Bar -->
+  <div class="utility-bar">
+    <div class="container utility-inner">
+      <div class="utility-left">
+        <span class="gov-badge">대한민국 정부 공공서비스</span>
+        <span class="utility-text">과학기술정보통신부 우정사업본부</span>
+      </div>
+      <div class="utility-right">
+        <a href="#faq">자주 묻는 질문</a>
+        <span class="divider">|</span>
+        <a href="#branch-finder">우체국 찾기</a>
+        <span class="divider">|</span>
+        <span class="tel-info">우편고객센터 <strong>1588-1300</strong></span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Main Header -->
+  <header class="main-header">
+    <div class="container header-inner">
+      <a href="#" class="logo" aria-label="우체국 주요 업무 안내 포털 홈">
+        <svg class="logo-icon" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <rect width="40" height="40" rx="10" fill="#E60012"/>
+          <path d="M9 13L20 21.5L31 13" stroke="white" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+          <rect x="8.5" y="12.5" width="23" height="15" rx="2.5" stroke="white" stroke-width="2.4"/>
+          <path d="M13 27.5H27" stroke="#FFD100" stroke-width="2.2" stroke-linecap="round"/>
+        </svg>
+        <div class="logo-text">
+          <span class="logo-title">우체국</span>
+          <span class="logo-sub">주요 업무 안내 포털</span>
+        </div>
+      </a>
+
+      <nav class="main-nav" aria-label="주요 메뉴">
+        <a href="#services" class="nav-link" data-tab-jump="postal">우편·택배</a>
+        <a href="#services" class="nav-link" data-tab-jump="finance">예금·금융</a>
+        <a href="#services" class="nav-link" data-tab-jump="insurance">우체국보험</a>
+        <a href="#services" class="nav-link" data-tab-jump="public">생활·공공</a>
+        <a href="#tools" class="nav-link">요금·배송조회</a>
+      </nav>
+
+      <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="메뉴 열기" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="container hero-inner">
+      <div class="hero-content">
+        <span class="hero-eyebrow">국민의 일상과 가장 가까운 공공 네트워크</span>
+        <h1>소중한 마음부터 금융·생활까지,<br /><strong>대한민국 우체국</strong>이 함께합니다</h1>
+        <p class="hero-desc">
+          전국 3,300여 개 우체국을 통해 보편적 우편 서비스, 국가가 보증하는 안전한 예금·보험,
+          그리고 국민 생활 밀착형 공공서비스를 제공합니다.
+        </p>
+        <div class="hero-actions">
+          <a href="#services" class="btn btn-primary">주요 업무 한눈에 보기</a>
+          <a href="#tools" class="btn btn-outline">요금 계산 · 배송 조회</a>
+        </div>
+      </div>
+
+      <!-- Hero Character & Quick Access Panel -->
+      <div class="hero-right-col">
+        <div class="mascot-card" aria-label="우체국 마스코트 제비 캐릭터">
+          <div class="mascot-bubble">안녕하세요! 국민과 함께하는 <strong>우체국 제비</strong>예요 ✉️</div>
+          <svg class="mascot-svg" viewBox="0 0 220 170" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="우체국 집배원 제비와 빨간 우체통 일러스트">
+            <!-- Ground shadow -->
+            <ellipse cx="110" cy="156" rx="76" ry="8" fill="#E2E8F0"/>
+            <!-- Red Mailbox -->
+            <rect x="138" y="68" width="44" height="76" rx="10" fill="#E60012"/>
+            <path d="M138 78C138 68 148 62 160 62C172 62 182 68 182 78V84H138V78Z" fill="#C2000F"/>
+            <rect x="146" y="76" width="28" height="6" rx="3" fill="#1E293B"/>
+            <rect x="145" y="138" width="30" height="14" rx="2" fill="#991B1B"/>
+            <path d="M150 100L160 107L170 100" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            <rect x="149" y="99" width="22" height="14" rx="2" stroke="white" stroke-width="1.8"/>
+
+            <!-- Swallow Mascot Body -->
+            <ellipse cx="82" cy="112" rx="30" ry="34" fill="#1E293B"/>
+            <ellipse cx="84" cy="116" rx="20" ry="25" fill="#FFFFFF"/>
+            <!-- Swallow Tail -->
+            <path d="M55 125L36 146L58 136L52 152L68 134Z" fill="#0F172A"/>
+            <!-- Swallow Head -->
+            <circle cx="84" cy="70" r="24" fill="#1E293B"/>
+            <!-- Cheeks -->
+            <circle cx="69" cy="74" r="4" fill="#FDA4AF" opacity="0.8"/>
+            <circle cx="99" cy="74" r="4" fill="#FDA4AF" opacity="0.8"/>
+            <!-- Eyes -->
+            <circle cx="75" cy="67" r="3.2" fill="#FFFFFF"/>
+            <circle cx="76" cy="67" r="1.6" fill="#0F172A"/>
+            <circle cx="93" cy="67" r="3.2" fill="#FFFFFF"/>
+            <circle cx="92" cy="67" r="1.6" fill="#0F172A"/>
+            <!-- Beak -->
+            <path d="M80 73L84 80L88 73Z" fill="#F59E0B"/>
+            <!-- Postman Cap -->
+            <path d="M62 56C64 42 74 36 84 36C94 36 104 42 106 56H62Z" fill="#E60012"/>
+            <rect x="59" y="54" width="50" height="6" rx="3" fill="#C2000F"/>
+            <circle cx="84" cy="46" r="4" fill="#FFD100"/>
+            <!-- Wing holding Envelope -->
+            <path d="M104 102C118 96 124 108 112 118C106 122 98 118 98 110Z" fill="#334155"/>
+            <!-- Envelope -->
+            <g transform="translate(106, 94) rotate(-8)">
+              <rect width="26" height="18" rx="3" fill="#FFFFFF" stroke="#E60012" stroke-width="2"/>
+              <path d="M2 2L13 10L24 2" stroke="#E60012" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+            </g>
+            <!-- Feet -->
+            <path d="M74 144V152M70 152H78" stroke="#F59E0B" stroke-width="2.5" stroke-linecap="round"/>
+            <path d="M92 144V152M88 152H96" stroke="#F59E0B" stroke-width="2.5" stroke-linecap="round"/>
+          </svg>
+        </div>
+
+        <div class="hero-quick-panel">
+        <h2>빠른 서비스 이용</h2>
+        <div class="quick-grid">
+          <a href="#tools" class="quick-card" data-tool-jump="tracking">
+            <div class="quick-icon">📦</div>
+            <div>
+              <strong>등기·택배 조회</strong>
+              <span>실시간 배송 상태 확인</span>
+            </div>
+          </a>
+          <a href="#tools" class="quick-card" data-tool-jump="calculator">
+            <div class="quick-icon">⚖️</div>
+            <div>
+              <strong>우편요금 계산기</strong>
+              <span>무게·종류별 예상 요금</span>
+            </div>
+          </a>
+          <a href="#branch-finder" class="quick-card">
+            <div class="quick-icon">📍</div>
+            <div>
+              <strong>우체국 찾기</strong>
+              <span>가까운 지점·영업시간</span>
+            </div>
+          </a>
+          <a href="#faq" class="quick-card">
+            <div class="quick-icon">💬</div>
+            <div>
+              <strong>자주 묻는 질문</strong>
+              <span>이용 안내 및 민원 해결</span>
+            </div>
+          </a>
+        </div>
+      </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Key Statistics Strip -->
+  <section class="stats-strip" aria-label="우체국 주요 지표">
+    <div class="container stats-grid">
+      <div class="stat-item">
+        <strong class="stat-num">3,300+</strong>
+        <span class="stat-label">전국 우체국 네트워크</span>
+      </div>
+      <div class="stat-item">
+        <strong class="stat-num">100%</strong>
+        <span class="stat-label">도서·산간 보편적 서비스</span>
+      </div>
+      <div class="stat-item">
+        <strong class="stat-num">국가보증</strong>
+        <span class="stat-label">예금·보험 전액 안전 보호</span>
+      </div>
+      <div class="stat-item">
+        <strong class="stat-num">140년+</strong>
+        <span class="stat-label">국민과 함께한 우정 역사</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Core Services Section -->
+  <section id="services" class="section services-section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">CORE SERVICES</span>
+        <h2>우체국의 4대 주요 업무</h2>
+        <p>국민의 생활과 비즈니스를 지원하는 우체국의 핵심 서비스를 분야별로 확인해 보세요.</p>
+      </div>
+
+      <!-- Category Tabs -->
+      <div class="service-tabs" role="tablist" aria-label="우체국 주요 업무 분야">
+        <button class="tab-btn active" role="tab" aria-selected="true" data-tab="postal">
+          <span class="tab-emoji">✉️</span> 우편·물류
+        </button>
+        <button class="tab-btn" role="tab" aria-selected="false" data-tab="finance">
+          <span class="tab-emoji">🏦</span> 예금·금융
+        </button>
+        <button class="tab-btn" role="tab" aria-selected="false" data-tab="insurance">
+          <span class="tab-emoji">🛡️</span> 우체국보험
+        </button>
+        <button class="tab-btn" role="tab" aria-selected="false" data-tab="public">
+          <span class="tab-emoji">🤝</span> 생활·공공서비스
+        </button>
+      </div>
+
+      <!-- Service Cards Container (Populated by JS) -->
+      <div id="serviceCardsContainer" class="service-cards-grid" role="tabpanel"></div>
+    </div>
+  </section>
+
+  <!-- Interactive Tools Section -->
+  <section id="tools" class="section tools-section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">SMART TOOLS</span>
+        <h2>우편·택배 간편 조회 및 계산기</h2>
+        <p>방문 전 예상 요금을 계산하거나 등기·택배의 배송 현황을 미리 체험해 보세요.</p>
+      </div>
+
+      <div class="tools-grid">
+        <!-- Tool 1: Postal Fee Calculator -->
+        <div class="tool-card" id="calculatorCard">
+          <div class="tool-header">
+            <h3>⚖️ 우편·택배 요금 간편 계산기</h3>
+            <p>보내실 우편물의 종류와 무게를 선택하면 예상 요금을 알려드립니다.</p>
+          </div>
+          <form id="feeCalculatorForm" class="tool-form">
+            <div class="form-group">
+              <label for="mailType">우편물 종류</label>
+              <select id="mailType" name="mailType">
+                <option value="standard">일반우편 (규격)</option>
+                <option value="registered">등기우편 (국내)</option>
+                <option value="parcel">우체국택배 (방문/창구)</option>
+                <option value="ems">EMS 국제특송 (아시아권 기준)</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="mailWeight">무게 (g / kg)</label>
+              <select id="mailWeight" name="mailWeight">
+                <option value="25">25g 이하 (편지 1~2장)</option>
+                <option value="50">50g 이하</option>
+                <option value="200">200g 이하</option>
+                <option value="1000">1kg 이하 (소형 소포)</option>
+                <option value="3000">3kg 이하 (중형 택배)</option>
+                <option value="5000">5kg 이하</option>
+                <option value="10000">10kg 이하</option>
+              </select>
+            </div>
+            <button type="submit" class="btn btn-primary btn-full">예상 요금 계산하기</button>
+          </form>
+          <div id="feeResult" class="tool-result" aria-live="polite">
+            <span class="result-label">예상 요금</span>
+            <strong class="result-value">430원</strong>
+            <span class="result-note">* 실제 창구 접수 시 규격 및 부가취급 여부에 따라 달라질 수 있습니다.</span>
+          </div>
+        </div>
+
+        <!-- Tool 2: Tracking Demo -->
+        <div class="tool-card" id="trackingCard">
+          <div class="tool-header">
+            <h3>📦 등기·택배 배송조회 체험</h3>
+            <p>등기번호 13자리를 입력하면 실시간 배송 단계를 확인할 수 있습니다.</p>
+          </div>
+          <form id="trackingForm" class="tool-form">
+            <div class="form-group">
+              <label for="trackingNumber">등기번호 (13자리)</label>
+              <div class="input-with-btn">
+                <input type="text" id="trackingNumber" placeholder="예: 1234567890123" maxlength="13" />
+                <button type="button" id="sampleTrackBtn" class="btn btn-secondary">샘플 입력</button>
+              </div>
+            </div>
+            <button type="submit" class="btn btn-primary btn-full">배송 상태 조회</button>
+          </form>
+          <div id="trackingResult" class="tracking-result" aria-live="polite">
+            <p class="tracking-placeholder">등기번호를 입력하거나 '샘플 입력'을 눌러 조회해 보세요.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Branch Finder Section -->
+  <section id="branch-finder" class="section branch-section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">BRANCH FINDER</span>
+        <h2>전국 주요 우체국 안내</h2>
+        <p>지역을 선택하여 가까운 우체국의 위치와 운영 시간, 제공 업무를 확인하세요.</p>
+      </div>
+
+      <div class="region-filter" id="regionFilter">
+        <button class="region-btn active" data-region="all">전체</button>
+        <button class="region-btn" data-region="서울">서울</button>
+        <button class="region-btn" data-region="부산">부산</button>
+        <button class="region-btn" data-region="대전">대전·세종</button>
+        <button class="region-btn" data-region="광주">광주·전남</button>
+        <button class="region-btn" data-region="제주">제주</button>
+      </div>
+
+      <div id="branchList" class="branch-grid"></div>
+    </div>
+  </section>
+
+  <!-- FAQ Section -->
+  <section id="faq" class="section faq-section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">FAQ</span>
+        <h2>자주 묻는 질문</h2>
+        <p>국민 여러분이 가장 자주 문의하시는 우체국 이용 정보를 모았습니다.</p>
+      </div>
+
+      <div class="faq-list" id="faqList"></div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="main-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <strong>과학기술정보통신부 우정사업본부</strong>
+        <p class="footer-info">
+          <span>세종특별자치시 도움5로 19 (어진동)</span>
+          <span class="footer-sep">|</span>
+          <span>우편고객센터 1588-1300</span>
+          <span class="footer-sep">|</span>
+          <span>금융고객센터 1588-1900</span>
+        </p>
+        <p class="copyright">© Korea Post Information Portal. 국민을 위한 공공정보 안내 서비스입니다.</p>
+      </div>
+      <div class="footer-links">
+        <a href="#services">우편·택배 안내</a>
+        <a href="#services">예금·보험 안내</a>
+        <a href="#tools">요금 계산기</a>
+        <a href="#branch-finder">우체국 찾기</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
